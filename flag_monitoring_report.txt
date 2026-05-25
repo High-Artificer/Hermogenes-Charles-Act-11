@@ -1,0 +1,21 @@
+=== SOC FLAG REPORT ===
+
+Name:  Hermogenes
+Cyber Handle: Sirienne, High Artificer
+Score: 8/10
+Rating: Junior Analyst
+
+=== USER ANSWERS ===
+Q1: Flag{auth.log}
+Q2: Flag{10}
+Q3: FLAG{10.0.0.5,192.168.1.10,203.0.113.50}
+Q4: Flag{203.0.113.50}
+Q5: Flag{203.0.113.50}
+Q6: Flag{Yes}
+Q7: Flag{entry_point_identified}
+Q8: Flag{entry_point_identified}
+Q9: Flag{45.33.32.1}
+Q10: FLAG{203.0.113.50-10-203.0.113.50}
+
+=== RESULT ===
+
